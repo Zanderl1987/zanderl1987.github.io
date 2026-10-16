@@ -1,0 +1,300 @@
+{
+  "profile": {
+    "name": "Zander Luke",
+    "tagline": "DATA SCIENTIST // AI ENGINEER",
+    "location": "Charlottesville, VA",
+    "availability": "Open to remote/hybrid Data Scientist & AI Engineer roles",
+    "links": {
+      "github": "https://github.com/Zanderl1987",
+      "linkedin": "https://www.linkedin.com/in/zander-luke-06790049"
+    },
+    "email_parts": ["zander.s.luke", "gmail.com"],
+    "resume_pdf": "assets/Zander-Luke-Resume.pdf"
+  },
+  "stats": [
+    {
+      "value": "$5M+", "prefix": "$", "count_to": 5, "suffix": "M+",
+      "label": "Lost-sales problem fixed",
+      "source_role": "fisher",
+      "source_text": "resolved a long-standing data-state problem that had driven $5M+ in accumulated lost sales"
+    },
+    {
+      "value": "75%", "count_to": 75, "suffix": "%",
+      "label": "Database load cut",
+      "source_role": "fisher",
+      "source_text": "Reduced AI driven database infrastructure load by 75%"
+    },
+    {
+      "value": "30+", "count_to": 30, "suffix": "+",
+      "label": "Clinical trials analyzed",
+      "source_role": "uva-cdt",
+      "source_text": "process and analyze data from over 30 clinical trials"
+    },
+    {
+      "value": "19", "count_to": 19,
+      "label": "Partner countries' trade data",
+      "source_role": "centrifuge",
+      "source_text": "data received directly from 19 partnered countries"
+    }
+  ],
+  "skill_groups": [
+    { "name": "Languages", "skills": ["Python", "SQL", "Groovy"] },
+    { "name": "ML & Analytics", "skills": ["Machine Learning", "Gradient Boosting", "NLP", "Time-Series Forecasting", "Generative AI / LLMs", "Statistical Testing", "Data Visualization"] },
+    { "name": "Data Engineering", "skills": ["ETL Pipelines", "Apache Iceberg", "Apache NiFi", "Elasticsearch", "Databricks", "Parquet / DuckDB"] },
+    { "name": "Cloud & DevOps", "skills": ["AWS Glue", "Amazon S3 Tables", "Amazon Aurora", "SageMaker Studio", "GitHub Actions"] },
+    { "name": "Domains", "skills": ["Finance", "Healthcare", "Federal / Trade", "Supply Chain & Logistics"] }
+  ],
+  "skill_aliases": {
+    "Python": ["Pandas", "NumPy", "PySpark", "Jupyter"],
+    "SQL": ["PostgreSQL", "Postgres", "MySQL", "T-SQL", "relational database", "relational databases"],
+    "Groovy": ["Apache Groovy"],
+    "Machine Learning": ["ML", "machine-learning", "scikit-learn", "sklearn", "predictive model", "predictive models", "predictive modeling", "predictive modelling", "classification model", "classification models"],
+    "Gradient Boosting": ["XGBoost", "LightGBM", "CatBoost", "gradient-boosted", "boosted trees"],
+    "NLP": ["natural language processing", "topic modeling", "topic modelling", "text analytics", "text analysis", "sentiment analysis", "spaCy", "NLTK"],
+    "Time-Series Forecasting": ["time series", "time-series", "forecasting", "ARIMA", "Prophet"],
+    "Generative AI / LLMs": ["generative AI", "GenAI", "Gen AI", "LLM", "LLMs", "large language model", "large language models", "prompt engineering", "RAG", "GPT", "Claude"],
+    "Statistical Testing": ["statistics", "statistical analysis", "statistical modeling", "statistical modelling", "hypothesis testing", "A/B testing", "A/B tests", "significance testing"],
+    "Data Visualization": ["data visualisation", "visualization", "visualisation", "dashboard", "dashboards", "Plotly", "Matplotlib", "Seaborn", "Altair", "Bokeh"],
+    "ETL Pipelines": ["ETL", "ELT", "data pipeline", "data pipelines", "data ingestion"],
+    "Apache Iceberg": ["Iceberg", "lakehouse", "data lake", "data lakes"],
+    "Apache NiFi": ["NiFi"],
+    "Elasticsearch": ["OpenSearch", "ELK stack", "Elastic Stack"],
+    "Databricks": ["Spark", "Apache Spark", "Delta Lake"],
+    "Parquet / DuckDB": ["Parquet", "DuckDB", "Apache Parquet"],
+    "AWS Glue": ["Glue", "AWS", "Amazon Web Services"],
+    "Amazon S3 Tables": ["S3", "Amazon S3", "S3 Tables"],
+    "Amazon Aurora": ["Aurora", "RDS", "Amazon RDS"],
+    "SageMaker Studio": ["SageMaker", "Amazon SageMaker"],
+    "GitHub Actions": ["CI/CD", "continuous integration"],
+    "Finance": ["financial services", "fintech", "banking", "capital markets", "asset management", "financial data", "equities"],
+    "Healthcare": ["health care", "clinical", "clinical trials", "life sciences", "pharmaceutical", "pharma", "biotech", "HIPAA"],
+    "Federal / Trade": ["federal agency", "federal agencies", "federal government", "government agency", "government agencies", "government client", "government clients", "public sector", "Homeland Security", "DHS", "public trust", "security clearance", "clearance", "international trade", "trade data", "customs"],
+    "Supply Chain & Logistics": ["supply chain", "logistics", "shipping", "freight", "maritime", "inventory", "procurement"]
+  },
+  "roles": [
+    {
+      "id": "fisher",
+      "org": "Fisher Auto Parts",
+      "short": "Fisher",
+      "title": "Principal Data Scientist / AI Engineer / Database Architect",
+      "client": null,
+      "start": "2026-03", "end": "2026-07",
+      "skills": ["Python", "SQL", "ETL Pipelines", "Apache Iceberg", "AWS Glue", "Amazon S3 Tables", "Amazon Aurora", "SageMaker Studio", "Generative AI / LLMs"],
+      "bullets": [
+        "Modernized the company's ETL architecture on AWS, replacing an unreliable batch process with a near-real-time Apache Iceberg data lake, which resolved a long-standing data-state problem that had driven $5M+ in accumulated lost sales and established accurate, point-in-time data across the business",
+        "Designed and implemented a cloud-native AWS analytics pipeline that unified legacy IBM AS400 (iSeries) systems with Amazon Aurora into a centralized Apache Iceberg data lake, establishing a versioned enterprise source of truth for analytics, auditing, and historical reporting",
+        "Reduced AI driven database infrastructure load by 75% after identifying and resolving a critical performance bottleneck through AI-assisted root cause analysis and pipeline redesign",
+        "Developed near-real-time AWS Glue ETL pipelines that refreshed enterprise analytics every five minutes while leveraging Apache Iceberg time travel to support historical state reconstruction without maintaining duplicate datasets",
+        "Engineered a custom JDBC integration between AWS Glue and legacy IBM AS400 systems, unlocking mission-critical enterprise data that had previously been inaccessible to modern cloud analytics workflows",
+        "Architected the Apache Iceberg storage layer on Amazon S3 Tables to deliver ACID transactions, schema evolution, and scalable historical analytics while simplifying long-term data management",
+        "Designed automated optimization and compaction workflows that consolidated high-frequency incremental snapshots into analytics-optimized Iceberg tables, improving query performance while reducing storage costs and operational overhead",
+        "Standardized development and deployment workflows in Amazon SageMaker Studio, creating a centralized engineering environment for building, testing, validating, and orchestrating cloud-native data pipelines across the platform",
+        "Integrated frontier language models, including Claude, into the software development lifecycle to accelerate code reviews, validate infrastructure changes, generate implementation strategies, and improve development velocity across multiple concurrent initiatives",
+        "Designed multi-model AI workflows that combined specialized reasoning capabilities across Claude and Fable, improving generated code quality while reducing token consumption and overall AI operating costs"
+      ]
+    },
+    {
+      "id": "centrifuge",
+      "org": "Centrifuge LLC",
+      "short": "DHS",
+      "title": "Data Scientist",
+      "client": "Department of Homeland Security (DHS) – ICE, HSI",
+      "start": "2024-10", "end": "2026-03",
+      "skills": ["Python", "SQL", "Groovy", "ETL Pipelines", "Apache NiFi", "Elasticsearch", "Databricks", "Machine Learning", "Federal / Trade"],
+      "bullets": [
+        "Wrote new and improved existing Python code to analyze Panjiva import and export data, as well as data received directly from 19 partnered countries, improving data quality and understanding that helped countries catch international gangs, seize millions of dollars from organized criminal organizations, and apprehend violent gang members",
+        "Managed and optimized the team's Elasticsearch infrastructure by writing queries that supported NiFi data ingestion and machine learning processes, a performance increase that helped the team obtain new contracts with 6 additional countries",
+        "Optimized DHS's Data Analysis & Research for Trade Transparency System (DARTTS) by scaling its Apache NiFi ingestion and processing pipelines with Groovy, SQL, and Python scripts, increasing the platform's users and overall performance",
+        "Designed and maintained NiFi process flows that made import and export data storage in Elasticsearch more efficient and robust, increasing the functionality of multiple products heavily used by DHS field agents",
+        "Utilized Databricks to maintain and deploy machine learning models that normalize datasets from multiple sources, increasing data quality",
+        "Improved and maintained consistent process documentation on the team's wiki, increasing transparency of technical details and operations between teams"
+      ]
+    },
+    {
+      "id": "trymarine",
+      "org": "TryMarine Global",
+      "short": "TryMarine",
+      "title": "Data Science Consultant",
+      "client": null,
+      "start": "2023-10", "end": "2024-10",
+      "skills": ["ETL Pipelines", "Machine Learning", "Data Visualization"],
+      "bullets": [
+        "Enhanced the efficiency of the client's data collection, storage, analysis, and visualization processes by 30%, amplifying the organization's ability to scale up its data processes",
+        "Spearheaded the design and development of a full-scale data platform that supports data storage, analysis, and machine learning",
+        "Advised senior leaders on data best practices that led to the company securing a $260,000 contract"
+      ]
+    },
+    {
+      "id": "uva-cdt",
+      "org": "UVA Center for Diabetes Technology",
+      "short": "UVA CDT",
+      "title": "Senior Data Analyst / Data Scientist",
+      "client": null,
+      "start": "2020-03", "end": "2023-05",
+      "skills": ["Python", "SQL", "Machine Learning", "Statistical Testing", "Healthcare"],
+      "bullets": [
+        "Collaborated with developers to develop and maintain advanced machine learning models that replicated the functionality of the human pancreas; the technology was tested in a large number of clinical trials, with results published in journals including the New England Journal of Medicine",
+        "Leveraged Python and SQL to process and analyze data from over 30 clinical trials for publications, significantly bolstering the organization's attainment of numerous multi-million dollar study grants",
+        "Increased data infrastructure efficiency by over 50% by using Python to automate data processes, improving cloud infrastructure design, and implementing version control",
+        "Improved system usage metrics collection by 20% by designing and building a system that produced a quantitative score of how much users trusted the model's treatment recommendations"
+      ]
+    },
+    {
+      "id": "kensho",
+      "org": "S&P Global Market Intelligence",
+      "short": "Kensho",
+      "title": "Kensho Product Specialist – Advanced Analytics Platforms",
+      "client": null,
+      "start": "2017-07", "end": "2019-03",
+      "skills": ["Python", "NLP", "Machine Learning", "Time-Series Forecasting", "Finance"],
+      "bullets": [
+        "Increased commercial workflow efficiency by 15% by developing an NLP machine learning model that found upselling opportunities by matching client business profiles to companies already using a given product",
+        "Created a feature extraction and time series model using Prophet that accurately predicted department sales numbers and highlighted cyclical trends",
+        "Collaborated with commercial teams to deliver product demos and training to clients and internal personnel, increasing product adoption by 50%",
+        "Increased annual client subscription renewals by 30% through client support for S&P Global and Kensho's investment management products",
+        "Performed over 1,000 demos and meetings a year, translating ideas between Kensho developers, clients, and commercial teams to build a product suite that better met client needs"
+      ]
+    },
+    {
+      "id": "sp-analyst",
+      "org": "S&P Global Market Intelligence",
+      "short": "S&P",
+      "title": "Senior Financial Analyst & Subject Matter Expert",
+      "client": null,
+      "start": "2014-08", "end": "2017-07",
+      "skills": ["Finance"],
+      "bullets": [
+        "Identified pertinent trends in the company's data and published regular editorial research reports informing clients of meaningful market and industry trends",
+        "Led collaboration with data engineers, analysts, and data architects to improve the accuracy and integrity of data in the company's products, increasing client satisfaction and subscription growth",
+        "Spearheaded consulting and training for clients and internal stakeholders, including custom Excel templates for specific data needs, leading to a notable increase in client usage",
+        "Delivered client support for the Capital Markets Research Desk data products with a 98–100% monthly client satisfaction score on closed support tickets"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "trial-stopping",
+      "short": "Trial stopping",
+      "name": "Clinical-trial stopping model",
+      "group": "ml",
+      "status": "live",
+      "summary": "Predicts which US clinical trials will be stopped early, using only what is known when they register. Trained on 2007–2014 trials, tested on 2015–2017.",
+      "metrics": ["Average precision 0.30 vs 0.17 base rate", "AUC 0.71", "Top 1% flagged: 47% were actually stopped", "41K training / 18K test trials"],
+      "chart": {"measure": "Average precision", "caption": "Average precision: higher is better. Random guessing scores the base rate.", "bars": [{"label": "Model", "kind": "model", "shown": "0.30"}, {"label": "Random", "kind": "random", "shown": "0.17"}]},
+      "skills": ["Python", "Machine Learning", "Gradient Boosting", "Statistical Testing", "Healthcare"],
+      "url": "https://github.com/Zanderl1987/ClinicalTrialsGovParser/tree/main/analysis/trial_stopping"
+    },
+    {
+      "id": "port-disruption",
+      "short": "Port warnings",
+      "name": "Port disruption early warning",
+      "group": "ml",
+      "status": "live",
+      "summary": "A weekly watch list of ports whose ship calls are likely to drop sharply, built from IMF PortWatch port calls, chokepoint transits and GDACS disaster alerts. Published to a live page every week.",
+      "metrics": ["Average precision 0.078–0.085 vs 0.031 for the best simple rule (random: 0.008)", "Beats the rule in every year, 2023–2026", "Backtested on 393K port-weeks", "About 1 in 8 alerts is right: a ranked watch list, not an alarm"],
+      "chart": {"measure": "Average precision", "caption": "Average precision: higher is better. Random guessing scores the base rate.", "bars": [{"label": "Model", "kind": "model", "shown": "0.078–0.085"}, {"label": "Best simple rule", "kind": "rule", "shown": "0.031"}, {"label": "Random", "kind": "random", "shown": "0.008"}]},
+      "skills": ["Python", "Machine Learning", "Gradient Boosting", "GitHub Actions", "Data Visualization", "Supply Chain & Logistics"],
+      "url": "https://github.com/Zanderl1987/ShippingDataPipeline/tree/main/src/ml/disruption_warning",
+      "live_url": "https://zanderl1987.github.io/ShippingDataPipeline/"
+    },
+    {
+      "id": "food-price-spike",
+      "short": "Food prices",
+      "name": "Food-price spike early warning",
+      "group": "ml",
+      "status": "in_progress",
+      "summary": "Predicts which WFP-monitored food markets will move into a new price spike (WFP ALPS alert or crisis) within three months.",
+      "metrics": ["Average precision 0.40 vs 0.36 for a rule and 0.19 base rate (test set 2022+, scored once)", "Beats the rule in every test year", "XGBoost with calibrated probabilities"],
+      "chart": {"measure": "Average precision", "caption": "Average precision: higher is better. Random guessing scores the base rate.", "bars": [{"label": "Model", "kind": "model", "shown": "0.40"}, {"label": "Simple rule", "kind": "rule", "shown": "0.36"}, {"label": "Random", "kind": "random", "shown": "0.19"}]},
+      "skills": ["Python", "Machine Learning", "Gradient Boosting", "Statistical Testing", "GitHub Actions"],
+      "url": null
+    },
+    {
+      "id": "shipping-data-pipeline",
+      "short": "Shipping data",
+      "name": "Shipping data pipeline",
+      "group": "pipeline",
+      "status": "live",
+      "summary": "Collects public shipping data (vessel movements, port calls, freight rates, oil trade and maritime risk) into one queryable store, refreshed by CI.",
+      "metrics": ["19 collectors", "14 tables", "629 tests"],
+      "skills": ["Python", "ETL Pipelines", "Parquet / DuckDB", "GitHub Actions", "Supply Chain & Logistics"],
+      "url": "https://github.com/Zanderl1987/ShippingDataPipeline"
+    },
+    {
+      "id": "financial-data-pipeline",
+      "short": "Financial data",
+      "name": "Financial data pipeline",
+      "group": "pipeline",
+      "status": "live",
+      "summary": "An alpha-research data platform: free/public-source pipelines feed a partitioned Parquet store with a DuckDB query layer, cross-sectional factor signals and point-in-time-safe event-study backtests.",
+      "metrics": ["~85 pipelines", "130+ curated tables", "761 tests"],
+      "skills": ["Python", "ETL Pipelines", "Parquet / DuckDB", "Statistical Testing", "Finance"],
+      "url": "https://github.com/Zanderl1987/financial-data-pipeline"
+    },
+    {
+      "id": "freight-rail-data-pipeline",
+      "short": "Freight rail",
+      "name": "Freight rail data pipeline",
+      "group": "pipeline",
+      "status": "live",
+      "summary": "Twelve public freight-rail and container-shipping sources, each with its own idea of dates and regions, normalized into one store you can join across.",
+      "metrics": ["52M rows", "11 tables", "218 tests at 77% coverage"],
+      "skills": ["Python", "ETL Pipelines", "Parquet / DuckDB", "GitHub Actions", "Supply Chain & Logistics"],
+      "url": "https://github.com/Zanderl1987/freight-rail-data-pipeline"
+    },
+    {
+      "id": "consumer-goods-price-pipeline",
+      "short": "Consumer goods",
+      "name": "Consumer goods price pipeline",
+      "group": "pipeline",
+      "status": "live",
+      "summary": "Prices for groceries, fuel, durable goods, tires, used cars and household goods from free public sources, deduplicated into curated tables behind a DuckDB layer.",
+      "metrics": ["78 tests"],
+      "skills": ["Python", "ETL Pipelines", "Parquet / DuckDB"],
+      "url": "https://github.com/Zanderl1987/consumer-goods-price-pipeline"
+    },
+    {
+      "id": "clinicaltrials-gov-parser",
+      "short": "Trials parser",
+      "name": "ClinicalTrials.gov parser",
+      "group": "pipeline",
+      "status": "live",
+      "summary": "Fetches, parses and exports all ~593K ClinicalTrials.gov records, with rate-limited pagination and a resume mode that won't corrupt output.",
+      "metrics": ["~593K records", "5 output formats", "88 tests"],
+      "skills": ["Python", "ETL Pipelines", "Parquet / DuckDB", "Healthcare"],
+      "url": "https://github.com/Zanderl1987/ClinicalTrialsGovParser"
+    },
+    {
+      "id": "str-housing",
+      "short": "STR housing",
+      "name": "STR density vs housing costs",
+      "group": "research",
+      "status": "live",
+      "summary": "Do ZIP codes with more short-term rentals see different housing-cost growth? A keyless research pipeline across five US metros.",
+      "metrics": ["Home-price growth vs STR density: Spearman −0.34", "Rents: no relationship found, reported as-is", "5 metros, ZIP level"],
+      "skills": ["Python", "ETL Pipelines", "Statistical Testing"],
+      "url": "https://github.com/Zanderl1987/str-housing-pipeline"
+    },
+    {
+      "id": "earnings-sentiment",
+      "short": "Earnings study",
+      "name": "Earnings call sentiment study",
+      "group": "research",
+      "status": "live",
+      "summary": "Do executives talk more, in denser language, when the quarter went badly? Tested against external performance labels: so far the answer is no.",
+      "metrics": ["90 correlations, 1 at p < 0.05 (about what chance gives)", "5 tickers × 23–24 quarters", "34 tests"],
+      "skills": ["Python", "NLP", "Statistical Testing", "Finance"],
+      "url": "https://github.com/Zanderl1987/earnings_sentiment_tool"
+    }
+  ],
+  "education": [
+    { "school": "University of Virginia, McIntire School of Commerce", "degree": "B.S. in Commerce", "detail": "Concentrations: Information Technology; Data Analytics", "start": "2011", "end": "2013" },
+    { "school": "Piedmont Virginia Community College", "degree": "Business Administration", "detail": "", "start": "2009", "end": "2011" }
+  ],
+  "clearance": "Active Public Trust Security Clearance (Department of Homeland Security)",
+  "about": [
+    "Active musician in the local music scene for over 20 years",
+    "Music recording and production",
+    "Active member of local data science and technology groups"
+  ]
+}

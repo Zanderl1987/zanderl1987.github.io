@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zander Luke · Data Scientist &amp; AI Engineer</title>
+  <meta name="description" content="Interactive resume of Zander Luke, Data Scientist and AI Engineer: impact, skills, experience and open-source data and ML projects.">
+  <meta property="og:title" content="Zander Luke · Data Scientist &amp; AI Engineer">
+  <meta property="og:description" content="Interactive resume: impact, skills, experience and open-source data and ML projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zanderl1987.github.io/">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="wrap hero" id="top">
+    <div class="monogram" aria-hidden="true">ZL</div>
+    <h1 id="hero-name"><span>Zander</span> <span>Luke</span></h1>
+    <p class="tagline">DATA SCIENTIST // AI ENGINEER</p>
+    <p class="meta">Charlottesville, VA · Open to remote/hybrid Data Scientist &amp; AI Engineer roles</p>
+    <nav class="links" aria-label="Résumé and profiles">
+      <a class="btn primary" href="assets/Zander-Luke-Resume.pdf" download>Download résumé</a>
+      <a class="btn" href="https://github.com/Zanderl1987" rel="me">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/zander-luke-06790049" rel="me">LinkedIn</a>
+      <a class="btn" id="email-link" hidden>Email</a>
+    </nav>
+    <p class="notice" role="status">The interactive view didn't load. The résumé PDF above has everything.</p>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="impact" class="needs-data" aria-labelledby="impact-h">
+      <h2 id="impact-h">Impact</h2>
+      <div class="stats" id="stats"></div>
+      <p class="hint">Tap a number to see where it comes from.</p>
+    </section>
+
+    <section id="skills" class="needs-data" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      <div class="jd" id="jd">
+        <label class="jd-label" for="jd-text">Paste a job description</label>
+        <textarea id="jd-text" rows="5" maxlength="20000" placeholder="Paste the job ad here…"></textarea>
+        <div class="jd-actions">
+          <button class="btn primary" id="jd-match" type="button">Match</button>
+          <span class="jd-note">Runs in your browser; the text isn't sent anywhere.</span>
+        </div>
+        <ul class="jd-results" id="jd-results" aria-live="polite"></ul>
+      </div>
+      <div class="filter-bar">
+        <span class="match-count" id="match-count" aria-live="polite"></span>
+        <button class="clear" id="clear-skills" type="button" disabled>Clear</button>
+      </div>
+      <div id="skill-groups"></div>
+    </section>
+
+    <section id="experience" class="needs-data" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+      <div class="timeline" id="timeline"></div>
+      <div class="roles" id="roles"></div>
+    </section>
+
+    <section id="network" class="needs-data" aria-labelledby="net-h">
+      <h2 id="net-h">How it all connects</h2>
+      <p class="net-legend">
+        <span><span class="key is-skill"></span>Skill</span>
+        <span><span class="key is-role"></span>Job</span>
+        <span><span class="key is-project"></span>Project</span>
+      </p>
+      <div class="network" id="network-map"></div>
+      <p class="hint">Drag the dots. Hover or tap one to see its links; click a skill (or tap it twice) to filter by it.</p>
+    </section>
+
+    <section id="projects" class="needs-data" aria-labelledby="proj-h">
+      <h2 id="proj-h">Projects</h2>
+      <div id="project-groups"></div>
+    </section>
+
+    <section id="education" class="needs-data" aria-labelledby="edu-h">
+      <h2 id="edu-h">Education &amp; clearance</h2>
+      <div class="edu-grid" id="edu"></div>
+      <div class="badge" id="clearance"></div>
+    </section>
+
+    <section id="about" class="needs-data" aria-labelledby="about-h">
+      <h2 id="about-h">Off the clock</h2>
+      <ul class="about-list" id="about-list"></ul>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    Hand-built with plain HTML/CSS/JS · <a href="https://github.com/Zanderl1987/Zanderl1987.github.io">view source</a><span class="term-wrap" id="term-wrap"> · <button class="term-btn" id="term-open" type="button" aria-label="Open terminal mode" title="Terminal mode (or press `)">&gt;_</button></span>
+  </footer>
+</body>
+</html>
