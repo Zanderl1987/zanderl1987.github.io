@@ -16,7 +16,7 @@ PROJECT_GROUPS = {"ml", "pipeline", "research"}
 PROJECT_STATUSES = {"live", "in_progress"}
 SKIP_DIRS = {".git", ".superpowers", ".private", "build", "node_modules", "__pycache__", ".pytest_cache"}
 TEXT_SUFFIXES = {".html", ".css", ".js", ".mjs", ".json", ".md", ".py", ".svg", ".txt", ".ini", ""}
-PHONE = re.compile(r"\(?\b\d{3}\)?[-.\s]\d{3}[-.\s]\d{4}\b")
+PHONE = re.compile(r"\(?\b\d{3}\)?[-.\s]\d{3}[-.\s]\d{4}\b|\b\d{10}\b")
 YEAR_MONTH = re.compile(r"\d{4}-\d{2}")
 
 
@@ -172,3 +172,10 @@ def test_chart_numbers_appear_in_metrics():
 def test_every_project_has_a_short_label():
     for project in DATA["projects"]:
         assert 0 < len(project.get("short", "")) <= 14, project["id"]
+
+
+def test_phone_pattern_catches_unseparated_digits():
+    # Built from parts so this file doesn't trip the published-files scan.
+    area, prefix, line = "434", "555", "1234"
+    for number in (area + prefix + line, f"({area}) {prefix}-{line}", f"{area}.{prefix}.{line}", f"+1 {area} {prefix} {line}"):
+        assert PHONE.search(f"call {number} today"), number

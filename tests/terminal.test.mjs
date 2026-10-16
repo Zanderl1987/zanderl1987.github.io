@@ -60,3 +60,11 @@ test("terminal: tab completion fills unique prefixes only", () => {
   assert.equal(complete("match py"), null);
   assert.equal(complete("zz"), null);
 });
+
+test("terminal: input past MAX_INPUT characters is ignored, like the job-ad box", async () => {
+  const { MAX_INPUT } = await import("../js/terminal.js");
+  assert.equal(MAX_INPUT, 20000);
+  const filler = "lorem ".repeat(Math.ceil(MAX_INPUT / 6));
+  assert.deepEqual(runCommand(`match ${filler} Python`, data).skills, []);
+  assert.deepEqual(runCommand(`match Python ${filler}`, data).skills, ["Python"]);
+});

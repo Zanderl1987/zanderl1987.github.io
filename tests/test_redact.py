@@ -2,7 +2,7 @@ from xml.dom import minidom
 
 import pytest
 
-from tools.redact_resume import REPLACEMENT, redact_xml, visible_text
+from tools.redact_resume import AUTHOR, REPLACEMENT, redact_xml, set_author, visible_text
 
 W_NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"'
 
@@ -43,3 +43,16 @@ def test_refuses_when_a_private_string_survives():
     xml = doc('<w:p><w:r><w:instrText>HYPERLINK "maps?q=42 Example Ln"</w:instrText></w:r></w:p>')
     with pytest.raises(ValueError):
         redact_xml(xml, ["Example Ln"])
+
+
+def test_set_author_replaces_creator_and_last_editor():
+    core = (
+        '<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" '
+        'xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:title>Resume</dc:title>'
+        "<dc:creator>Someone Else</dc:creator><cp:lastModifiedBy>someone@example.edu</cp:lastModifiedBy></cp:coreProperties>"
+    )
+    out = set_author(core)
+    assert "Someone Else" not in out and "example.edu" not in out
+    assert f"<dc:creator>{AUTHOR}</dc:creator>" in out and f"<cp:lastModifiedBy>{AUTHOR}</cp:lastModifiedBy>" in out
+    assert "<dc:title>Resume</dc:title>" in out
+    minidom.parseString(out)

@@ -5,6 +5,7 @@ import { assembleEmail, formatRange } from "./logic.js";
 import { NO_MATCH, findMatches } from "./matcher.js";
 
 export const PROMPT = "visitor@zander:~$";
+export const MAX_INPUT = 20000; // same limit as the job-ad box
 const HELP = [
   ["help", "list commands"],
   ["whoami", "name, role and location"],
@@ -23,7 +24,7 @@ const WELCOME = ["Zander Luke · résumé terminal", "Type `help` to list comman
 const JOKE = "Permission granted. Sending offer letter… just kidding. Try `contact`.";
 
 export function runCommand(input, data) {
-  const line = input.trim();
+  const line = input.slice(0, MAX_INPUT).trim();
   if (!line) return { lines: [] };
   if (line.toLowerCase().split(/\s+/).join(" ") === "sudo hire zander") return { lines: [JOKE] };
   const word = line.split(/\s+/)[0];
@@ -100,7 +101,7 @@ export function initTerminal(ctx) {
     returnFocus = document.activeElement;
     const output = el("div", { class: "term-out", "aria-live": "polite" });
     const input = el("input", {
-      class: "term-in", type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: "false",
+      class: "term-in", type: "text", maxlength: String(MAX_INPUT), autocomplete: "off", autocapitalize: "off", spellcheck: "false",
       "aria-label": "Terminal command",
     });
     const form = el("form", { class: "term-line" }, [el("span", { class: "term-prompt", "aria-hidden": "true", text: PROMPT }), input]);

@@ -66,8 +66,13 @@ export function renderMatcher(ctx) {
   const list = document.getElementById("jd-results");
   const skills = ctx.data.skill_groups.flatMap((group) => group.skills);
   document.getElementById("jd-match").addEventListener("click", () => {
+    if (!text.value.trim()) {
+      // Nothing pasted: leave any skills the visitor picked by hand alone.
+      list.replaceChildren(el("li", { class: "jd-empty", text: "Paste a job description first." }));
+      return;
+    }
     const matches = findMatches(text.value, skills, ctx.data.skill_aliases);
-    showMatches(list, matches, text.value.trim() === "");
+    showMatches(list, matches);
     ctx.setSelectedSkills(matches.map((match) => match.skill));
   });
   text.addEventListener("input", ctx.applyFilter); // keeps Clear enabled while there is text
@@ -78,9 +83,9 @@ export function renderMatcher(ctx) {
   });
 }
 
-function showMatches(list, matches, blank) {
+function showMatches(list, matches) {
   if (!matches.length) {
-    list.replaceChildren(el("li", { class: "jd-empty", text: blank ? "Paste a job description first." : NO_MATCH }));
+    list.replaceChildren(el("li", { class: "jd-empty", text: NO_MATCH }));
     return;
   }
   list.replaceChildren(...matches.map((match) => el("li", {}, [
