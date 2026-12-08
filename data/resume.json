@@ -216,7 +216,7 @@
       "group": "pipeline",
       "status": "live",
       "summary": "Collects public shipping data (vessel movements, port calls, freight rates, oil trade and maritime risk) into one queryable store, refreshed by CI.",
-      "metrics": ["19 collectors", "14 tables", "629 tests"],
+      "metrics": ["45 collectors", "41 published tables", "643 tests"],
       "skills": ["Python", "ETL Pipelines", "Parquet / DuckDB", "GitHub Actions", "Supply Chain & Logistics"],
       "url": "https://github.com/Zanderl1987/ShippingDataPipeline"
     },
@@ -252,6 +252,17 @@
       "metrics": ["78 tests"],
       "skills": ["Python", "ETL Pipelines", "Parquet / DuckDB"],
       "url": "https://github.com/Zanderl1987/consumer-goods-price-pipeline"
+    },
+    {
+      "id": "databricks-lakehouse",
+      "short": "Databricks",
+      "name": "Databricks lakehouse notebooks",
+      "group": "pipeline",
+      "status": "live",
+      "summary": "Three Databricks notebooks rebuild public shipping, clinical-trial and market data as Delta tables (bronze, silver, gold), then answer one question each with Spark SQL and Spark ML, with every model run tracked in MLflow.",
+      "metrics": ["Red Sea crisis: the Cape of Good Hope gained 0.95 ships for each ship Suez lost (range 0.55–1.35)", "Spark ML flag caught 3 of 4 real chokepoint traffic drops within 2 weeks, with 3% false flags", "460K clinical trials in Delta; Spark ML stopping model: average precision 0.28 vs 0.17 base rate", "SPY volatility forecast (HAR + VIX): 20% lower error than last month's level; registered in Unity Catalog"],
+      "skills": ["Python", "SQL", "Databricks", "ETL Pipelines", "Machine Learning", "Time-Series Forecasting"],
+      "url": "https://github.com/Zanderl1987/ShippingDataPipeline/blob/main/notebooks/databricks/shipping_lakehouse.py"
     },
     {
       "id": "clinicaltrials-gov-parser",
