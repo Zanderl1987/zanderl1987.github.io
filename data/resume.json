@@ -265,6 +265,18 @@
       "url": "https://github.com/Zanderl1987/ShippingDataPipeline/blob/main/notebooks/databricks/shipping_lakehouse.py"
     },
     {
+      "id": "pipeline-dashboard",
+      "short": "Dashboard",
+      "name": "Pipeline health dashboard",
+      "group": "pipeline",
+      "status": "live",
+      "summary": "A public page that answers one question first: is anything in my data pipelines broken right now, and how do I fix it? Two collectors, one on my PC and one in GitHub Actions, write run results, table freshness and model scores to a Postgres database; a Streamlit app shows them.",
+      "metrics": ["Watches 19 jobs on 3 platforms (Windows Task Scheduler, Databricks, GitHub Actions) and 337 published tables", "Groups failures by cause: one expired login shows as one problem with its fix, not one alarm per job", "Judges each table against its own update rhythm: late after 2x its usual gap, stale after 4x", "Spends no Databricks compute and runs on free tiers; 132 tests"],
+      "skills": ["Python", "SQL", "ETL Pipelines", "Databricks", "GitHub Actions", "Data Visualization"],
+      "url": "https://github.com/Zanderl1987/pipeline-dashboard",
+      "live_url": "https://pipeline-dashboard-kds8qzzie4mnvtqkrsbvuv.streamlit.app"
+    },
+    {
       "id": "clinicaltrials-gov-parser",
       "short": "Trials parser",
       "name": "ClinicalTrials.gov parser",
